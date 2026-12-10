@@ -1,0 +1,2 @@
+Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim -- -j20 -l20
+Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim -- -j20 -l20

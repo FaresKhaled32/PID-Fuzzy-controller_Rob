@@ -1,0 +1,6 @@
+[0.120s] Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim -- -j20 -l20
+[0.122s] [0mCMake Error: The current CMakeCache.txt directory /mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim/CMakeCache.txt is different than the directory /mdrive/fa26737/LAB2/CE801/build/limo_sim where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0.217s] [0mCMake Error: The source directory "/mdrive/fa26737/LAB2/CE801/src/limo_sim" does not exist.
+[0.217s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.220s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.471s] Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/build/limo_sim -- -j20 -l20

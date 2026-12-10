@@ -1,0 +1,118 @@
+[0.102s] Invoking command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /mdrive/fa26737/LAB2/CE801/src/limo_sim -DCMAKE_INSTALL_PREFIX=/mdrive/fa26737/LAB2/CE801/install/limo_sim
+[0.249s] -- The C compiler identification is GNU 13.3.0
+[0.388s] -- The CXX compiler identification is GNU 13.3.0
+[0.420s] -- Detecting C compiler ABI info
+[0.878s] -- Detecting C compiler ABI info - done
+[0.887s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.887s] -- Detecting C compile features
+[0.888s] -- Detecting C compile features - done
+[0.915s] -- Detecting CXX compiler ABI info
+[1.474s] -- Detecting CXX compiler ABI info - done
+[1.485s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.486s] -- Detecting CXX compile features
+[1.486s] -- Detecting CXX compile features - done
+[1.558s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.709s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.013s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.101s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.124s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.157s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.191s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.308s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.329s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.813s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.814s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/mdrive/fa26737/LAB2/CE801/src/limo_sim/include>
+[2.814s] -- Configured cppcheck exclude dirs and/or files: 
+[2.864s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.864s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.929s] -- Added test 'lint_cmake' to check CMake code style
+[2.959s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.215s] -- Added test 'uncrustify' to check C / C++ code style
+[3.215s] -- Configured uncrustify additional arguments: 
+[3.262s] -- Added test 'xmllint' to check XML markup files
+[3.316s] -- Configuring done (3.2s)
+[3.659s] -- Generating done (0.3s)
+[3.801s] -- Build files have been written to: /mdrive/fa26737/LAB2/CE801/build/limo_sim
+[3.812s] Invoked command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /mdrive/fa26737/LAB2/CE801/src/limo_sim -DCMAKE_INSTALL_PREFIX=/mdrive/fa26737/LAB2/CE801/install/limo_sim
+[3.813s] Invoking command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2/CE801/build/limo_sim -- -j20 -l20
+[3.956s] [ 50%] [32mBuilding CXX object CMakeFiles/node.dir/src/node.cpp.o[0m
+[4.057s] [100%] [32m[1mLinking CXX executable node[0m
+[4.146s] [100%] Built target node
+[4.195s] Invoked command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2/CE801/build/limo_sim -- -j20 -l20
+[4.219s] Invoking command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /mdrive/fa26737/LAB2/CE801/build/limo_sim
+[4.237s] -- Install configuration: ""
+[4.256s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/lib/limo_sim/node
+[4.279s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch
+[4.296s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/old
+[4.304s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/old/right_wall_world.launch - Copy.py
+[4.323s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/old/limo_world.launch - Copy.py
+[4.339s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/old/empty_world.launch - Copy.py
+[4.354s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/old/obstacle_avoidance_world_old.launch.py
+[4.372s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/obstacle_avoidance_world.launch.py
+[4.392s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/empty_world.launch.py
+[4.408s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/limo_world.launch.py
+[4.429s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/launch/right_wall_world.launch.py
+[4.448s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/meshes
+[4.456s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/meshes/limo_base.dae
+[4.851s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/meshes/limo_wheel.dae
+[5.277s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/rviz
+[5.294s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/rviz/model_display.rviz
+[5.313s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/rviz/urdf.rviz
+[5.331s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/urdf
+[5.341s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/urdf/limo_four_diff.gazebo
+[5.359s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/urdf/limo_four_diff.xacro
+[5.374s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/urdf/limo_four_diff (Copy).sdf
+[5.390s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/urdf/limo_four_diff.sdf
+[5.406s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/worlds
+[5.414s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/worlds/obstacle_avoidance_world.world
+[5.434s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/worlds/right_wall_world.world
+[5.448s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/worlds/empty_world.world
+[5.464s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/worlds/limo_world.world
+[5.483s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models
+[5.491s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane
+[5.498s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane/model-1_2.sdf
+[5.514s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane/model-1_3.sdf
+[5.531s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane/model-1_4.sdf
+[5.546s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane/model.config
+[5.566s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/ground_plane/model.sdf
+[5.585s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun
+[5.591s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun/model-1_3.sdf
+[5.607s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun/model-1_2.sdf
+[5.623s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun/model-1_4.sdf
+[5.640s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun/model.config
+[5.656s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/sun/model.sdf
+[5.677s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common
+[5.685s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes
+[5.693s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/burger_base.dae
+[5.711s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/lds.dae
+[5.729s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/waffle_base.dae
+[5.747s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/r200.dae
+[5.782s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/tire.dae
+[5.800s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/waffle_pi_base.dae
+[5.817s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_common/model.config
+[5.833s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world
+[5.841s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes
+[5.847s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes/hexagon.dae
+[5.862s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes/wall.dae
+[5.883s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/model.config
+[5.899s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/model-1_4.sdf
+[5.914s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/models/turtlebot3_world/model.sdf
+[5.932s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/params
+[5.942s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/params/limo_coding_bridge.yaml
+[5.958s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/params/gazebo2.config
+[6.008s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/ament_index/resource_index/package_run_dependencies/limo_sim
+[6.033s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/ament_index/resource_index/parent_prefix_path/limo_sim
+[6.059s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/environment/ament_prefix_path.sh
+[6.077s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/environment/ament_prefix_path.dsv
+[6.095s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/environment/path.sh
+[6.111s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/environment/path.dsv
+[6.126s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/local_setup.bash
+[6.147s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/local_setup.sh
+[6.167s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/local_setup.zsh
+[6.185s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/local_setup.dsv
+[6.200s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/package.dsv
+[6.223s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/ament_index/resource_index/packages/limo_sim
+[6.242s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/cmake/limo_simConfig.cmake
+[6.260s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/cmake/limo_simConfig-version.cmake
+[6.275s] -- Installing: /mdrive/fa26737/LAB2/CE801/install/limo_sim/share/limo_sim/package.xml
+[6.296s] Invoked command in '/mdrive/fa26737/LAB2/CE801/build/limo_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /mdrive/fa26737/LAB2/CE801/build/limo_sim

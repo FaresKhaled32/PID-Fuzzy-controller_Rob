@@ -1,0 +1,179 @@
+[0.101s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.101s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74495f808170>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74495f9284a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74495f9284a0>>, mixin_verb=('build',))
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.135s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.135s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mdrive/fa26737/LAB2_ROB/CE801/src'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(limo_sim) by extension 'ros'
+[0.172s] DEBUG:colcon.colcon_core.package_identification:Package 'limo_sim' with type 'ros.ament_cmake' and name 'limo_sim'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(main_pkg) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'main_pkg' with type 'ros.ament_python' and name 'main_pkg'
+[0.179s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.179s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.179s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.179s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.179s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.213s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/src/install
+[0.224s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install
+[0.225s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 394 installed packages in /opt/ros/jazzy
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_args' from command line to 'None'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_target' from command line to 'None'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.281s] Level 5:colcon.colcon_core.verb:set package 'limo_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.281s] DEBUG:colcon.colcon_core.verb:Building package 'limo_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim', 'merge_install': False, 'path': '/mdrive/fa26737/LAB2_ROB/CE801/src/limo_sim', 'symlink_install': False, 'test_result_base': None}
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_target' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'main_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.282s] DEBUG:colcon.colcon_core.verb:Building package 'main_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg', 'merge_install': False, 'path': '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.282s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.283s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.283s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/mdrive/fa26737/LAB2_ROB/CE801/src/limo_sim' with build type 'ament_cmake'
+[0.283s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/mdrive/fa26737/LAB2_ROB/CE801/src/limo_sim'
+[0.284s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.284s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.284s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.305s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg' with build type 'ament_python'
+[0.306s] Level 1:colcon.colcon_core.shell:create_environment_hook('main_pkg', 'ament_prefix_path')
+[0.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/ament_prefix_path.ps1'
+[0.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/ament_prefix_path.dsv'
+[0.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/ament_prefix_path.sh'
+[0.323s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.323s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/src/install/main_pkg:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim -- -j20 -l20
+[0.579s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg'
+[0.579s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.579s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.607s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/src/install/main_pkg:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim -- -j20 -l20
+[0.629s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/src/install/main_pkg:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim
+[0.782s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(limo_sim)
+[0.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/src/install/main_pkg:/ufs/serve02/users/fa26737/M-Drive/LAB2_ROB/CE801/install/main_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /mdrive/fa26737/LAB2_ROB/CE801/src/build/limo_sim
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim' for CMake module files
+[0.799s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim' for CMake config files
+[0.841s] Level 1:colcon.colcon_core.shell:create_environment_hook('limo_sim', 'cmake_prefix_path')
+[0.841s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.ps1'
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.dsv'
+[0.848s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.sh'
+[0.852s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib'
+[0.855s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/bin'
+[0.856s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib/pkgconfig/limo_sim.pc'
+[0.856s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib/python3.12/site-packages'
+[0.857s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/bin'
+[0.858s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.ps1'
+[0.861s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.dsv'
+[0.865s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.sh'
+[0.869s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.bash'
+[0.872s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.zsh'
+[0.875s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/colcon-core/packages/limo_sim)
+[0.881s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(limo_sim)
+[0.881s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim' for CMake module files
+[0.897s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim' for CMake config files
+[0.952s] Level 1:colcon.colcon_core.shell:create_environment_hook('limo_sim', 'cmake_prefix_path')
+[0.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.ps1'
+[0.959s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.dsv'
+[0.964s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/hook/cmake_prefix_path.sh'
+[0.969s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib'
+[0.972s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/bin'
+[0.972s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib/pkgconfig/limo_sim.pc'
+[0.972s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/lib/python3.12/site-packages'
+[0.972s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/bin'
+[0.973s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.ps1'
+[0.977s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.dsv'
+[0.981s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.sh'
+[0.986s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.bash'
+[0.993s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/limo_sim/package.zsh'
+[0.999s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mdrive/fa26737/LAB2_ROB/CE801/src/install/limo_sim/share/colcon-core/packages/limo_sim)
+[1.257s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: init_catalog, bdist_dumb, upload, extract_messages, bdist_rpm, build_py, build_clib, bdist, editable_wheel, build_ext, develop, bdist_egg, install_scripts, upload_docs, egg_info, install_lib, register, build_scripts, test, update_catalog, compile_catalog, saveopts, sdist, alias, dist_info, symlink_data, bdist_wheel, clean, check, setopt, install_data, easy_install, install, install_headers, build, rotate, install_egg_info
+[1.274s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data
+[2.088s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg' for CMake module files
+[2.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data
+[2.102s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg' for CMake config files
+[2.138s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib'
+[2.141s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/bin'
+[2.141s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/pkgconfig/main_pkg.pc'
+[2.142s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages'
+[2.142s] Level 1:colcon.colcon_core.shell:create_environment_hook('main_pkg', 'pythonpath')
+[2.142s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/pythonpath.ps1'
+[2.145s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/pythonpath.dsv'
+[2.149s] INFO:colcon.colcon_core.shell:Creating environment hook '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/hook/pythonpath.sh'
+[2.152s] Level 1:colcon.colcon_core.environment:checking '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/bin'
+[2.153s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(main_pkg)
+[2.153s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/package.ps1'
+[2.156s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/package.dsv'
+[2.159s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/package.sh'
+[2.162s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/package.bash'
+[2.165s] INFO:colcon.colcon_core.shell:Creating package script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/main_pkg/package.zsh'
+[2.168s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/share/colcon-core/packages/main_pkg)
+[2.169s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.170s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.170s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.170s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.194s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.194s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.194s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.209s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.210s] INFO:colcon.colcon_core.shell:Creating prefix script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/local_setup.ps1'
+[2.216s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mdrive/fa26737/LAB2_ROB/CE801/src/install/_local_setup_util_ps1.py'
+[2.221s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/setup.ps1'
+[2.231s] INFO:colcon.colcon_core.shell:Creating prefix script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/local_setup.sh'
+[2.236s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mdrive/fa26737/LAB2_ROB/CE801/src/install/_local_setup_util_sh.py'
+[2.241s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/setup.sh'
+[2.246s] INFO:colcon.colcon_core.shell:Creating prefix script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/local_setup.bash'
+[2.251s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/setup.bash'
+[2.270s] INFO:colcon.colcon_core.shell:Creating prefix script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/local_setup.zsh'
+[2.276s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mdrive/fa26737/LAB2_ROB/CE801/src/install/setup.zsh'

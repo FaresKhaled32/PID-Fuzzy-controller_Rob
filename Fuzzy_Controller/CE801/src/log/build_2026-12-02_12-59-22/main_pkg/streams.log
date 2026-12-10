@@ -1,0 +1,28 @@
+[0.922s] Invoking command in '/mdrive/fa26737/LAB5_ROB/CE801/src/main_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data
+[1.128s] running egg_info
+[1.146s] writing ../build/main_pkg/main_pkg.egg-info/PKG-INFO
+[1.156s] writing dependency_links to ../build/main_pkg/main_pkg.egg-info/dependency_links.txt
+[1.162s] writing entry points to ../build/main_pkg/main_pkg.egg-info/entry_points.txt
+[1.169s] writing requirements to ../build/main_pkg/main_pkg.egg-info/requires.txt
+[1.175s] writing top-level names to ../build/main_pkg/main_pkg.egg-info/top_level.txt
+[1.336s] reading manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.345s] adding license file 'LICENSE'
+[1.345s] writing manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.348s] running build
+[1.348s] running build_py
+[1.359s] copying main_pkg/fuzzy_right_edge.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg
+[1.375s] copying main_pkg/fuzzy_goal_seeking.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg
+[1.390s] running install
+[1.399s] running install_lib
+[1.435s] copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/fuzzy_right_edge.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg
+[1.458s] copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/fuzzy_goal_seeking.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg
+[1.481s] byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/fuzzy_right_edge.py to fuzzy_right_edge.cpython-312.pyc
+[1.496s] byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/fuzzy_goal_seeking.py to fuzzy_goal_seeking.cpython-312.pyc
+[1.504s] running install_data
+[1.511s] running install_egg_info
+[1.541s] removing '/mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.586s] Copying ../build/main_pkg/main_pkg.egg-info to /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info
+[1.686s] running install_scripts
+[1.760s] Installing main_node script to /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/main_pkg
+[1.766s] writing list of installed files to '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/install.log'
+[1.788s] Invoked command in '/mdrive/fa26737/LAB5_ROB/CE801/src/main_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data

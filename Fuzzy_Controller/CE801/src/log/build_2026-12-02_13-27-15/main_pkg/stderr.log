@@ -1,0 +1,5 @@
+  File "/mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/fuzzy_right_edge.py", line 23
+    def apply_rules:
+                   ^
+SyntaxError: expected '('
+

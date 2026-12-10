@@ -1,0 +1,31 @@
+[0.945s] Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data
+[1.158s] running egg_info
+[1.176s] writing ../build/main_pkg/main_pkg.egg-info/PKG-INFO
+[1.184s] writing dependency_links to ../build/main_pkg/main_pkg.egg-info/dependency_links.txt
+[1.189s] writing entry points to ../build/main_pkg/main_pkg.egg-info/entry_points.txt
+[1.194s] writing requirements to ../build/main_pkg/main_pkg.egg-info/requires.txt
+[1.197s] writing top-level names to ../build/main_pkg/main_pkg.egg-info/top_level.txt
+[1.320s] reading manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.329s] adding license file 'LICENSE'
+[1.330s] writing manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.333s] running build
+[1.333s] running build_py
+[1.338s] copying main_pkg/main_node.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg
+[1.359s] copying main_pkg/marker_node.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg
+[1.372s] copying main_pkg/PID.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg
+[1.382s] running install
+[1.395s] running install_lib
+[1.426s] copying /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/main_node.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg
+[1.439s] copying /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/marker_node.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg
+[1.449s] copying /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/PID.py -> /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg
+[1.466s] byte-compiling /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/main_node.py to main_node.cpython-312.pyc
+[1.478s] byte-compiling /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/marker_node.py to marker_node.cpython-312.pyc
+[1.489s] byte-compiling /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/PID.py to PID.cpython-312.pyc
+[1.495s] running install_data
+[1.503s] running install_egg_info
+[1.532s] removing '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.578s] Copying ../build/main_pkg/main_pkg.egg-info to /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info
+[1.647s] running install_scripts
+[1.708s] Installing main_node script to /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/main_pkg
+[1.713s] writing list of installed files to '/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log'
+[1.732s] Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data

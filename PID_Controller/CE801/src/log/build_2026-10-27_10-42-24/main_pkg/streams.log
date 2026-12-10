@@ -1,0 +1,22 @@
+[0.885s] Invoking command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data
+[1.105s] running egg_info
+[1.123s] writing ../build/main_pkg/main_pkg.egg-info/PKG-INFO
+[1.131s] writing dependency_links to ../build/main_pkg/main_pkg.egg-info/dependency_links.txt
+[1.137s] writing entry points to ../build/main_pkg/main_pkg.egg-info/entry_points.txt
+[1.144s] writing requirements to ../build/main_pkg/main_pkg.egg-info/requires.txt
+[1.149s] writing top-level names to ../build/main_pkg/main_pkg.egg-info/top_level.txt
+[1.288s] reading manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.296s] adding license file 'LICENSE'
+[1.296s] writing manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'
+[1.299s] running build
+[1.299s] running build_py
+[1.307s] running install
+[1.311s] running install_lib
+[1.351s] running install_data
+[1.356s] running install_egg_info
+[1.378s] removing '/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.427s] Copying ../build/main_pkg/main_pkg.egg-info to /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info
+[1.514s] running install_scripts
+[1.575s] Installing main_node script to /mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/main_pkg
+[1.581s] writing list of installed files to '/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log'
+[1.602s] Invoked command in '/mdrive/fa26737/LAB2_ROB/CE801/src/main_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB2_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/main_pkg build --build-base /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/build install --record /mdrive/fa26737/LAB2_ROB/CE801/src/build/main_pkg/install.log --install-scripts $base/lib/main_pkg --single-version-externally-managed install_data

@@ -1,0 +1,294 @@
+[0.000000] (-) TimerEvent: {}
+[0.000468] (limo_sim) JobQueued: {'identifier': 'limo_sim', 'dependencies': OrderedDict()}
+[0.000626] (main_pkg) JobQueued: {'identifier': 'main_pkg', 'dependencies': OrderedDict()}
+[0.000730] (limo_sim) JobStarted: {'identifier': 'limo_sim'}
+[0.052659] (main_pkg) JobStarted: {'identifier': 'main_pkg'}
+[0.097220] (-) TimerEvent: {}
+[0.154000] (limo_sim) JobProgress: {'identifier': 'limo_sim', 'progress': 'cmake'}
+[0.197360] (-) TimerEvent: {}
+[0.227774] (limo_sim) Command: {'cmd': ['/usr/bin/cmake', '/mdrive/fa26737/LAB5_ROB/CE801/src/limo_sim', '-DCMAKE_INSTALL_PREFIX=/mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim'], 'cwd': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'fa26737', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/ufs/serve02/users/fa26737', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '32188', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'fa26737', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-179377084.slice/user@179377084.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'fa26737', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_VIRTUALENVWRAPPER_API': ' mkvirtualenv rmvirtualenv lsvirtualenv showvirtualenv workon add2virtualenv cdsitepackages cdvirtualenv lssitepackages toggleglobalsitepackages cpvirtualenv setvirtualenvproject mkproject cdproject mktmpenv wipeenv allvirtualenv', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/cseelab904-lx:@/tmp/.ICE-unix/32188,unix/cseelab904-lx:/tmp/.ICE-unix/32188', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c92c3ca2_85b0_47ab_aeb0_fb534e586157', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/179377084', 'DISPLAY': ':0', 'LANG': 'en_GB.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ZENOH_SESSION_CONFIG_URI': '/etc/zenoh-cpp/zenoh_session_config.json5', 'RMW_IMPLEMENTATION': 'rmw_zenoh_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/179377084/.mutter-Xwaylandauth.XTB8Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.181', 'SSH_AUTH_SOCK': '/run/user/179377084/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'KRB5CCNAME': 'FILE:/tmp/krb5cc_179377084', 'NLTK_DATA': '/usr/local/share/nltk-data', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUALENVWRAPPER_SCRIPT': '/usr/share/virtualenvwrapper/virtualenvwrapper.sh', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'QT_IM_MODULE': 'ibus', 'PWD': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'LC_ALL': 'en_GB.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.297494] (-) TimerEvent: {}
+[0.397989] (-) TimerEvent: {}
+[0.498306] (-) TimerEvent: {}
+[0.507525] (limo_sim) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.598514] (-) TimerEvent: {}
+[0.699065] (-) TimerEvent: {}
+[0.799330] (limo_sim) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.799979] (-) TimerEvent: {}
+[0.900511] (-) TimerEvent: {}
+[0.901093] (limo_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.000666] (-) TimerEvent: {}
+[1.101234] (-) TimerEvent: {}
+[1.201825] (-) TimerEvent: {}
+[1.302438] (-) TimerEvent: {}
+[1.402933] (-) TimerEvent: {}
+[1.503171] (-) TimerEvent: {}
+[1.603418] (-) TimerEvent: {}
+[1.703667] (-) TimerEvent: {}
+[1.737210] (main_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/main_pkg', 'build', '--build-base', '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build', 'install', '--record', '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/install.log', '--install-scripts', '$base/lib/main_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/mdrive/fa26737/LAB5_ROB/CE801/src/main_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'fa26737', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/ufs/serve02/users/fa26737', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '32188', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'fa26737', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-179377084.slice/user@179377084.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'fa26737', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_VIRTUALENVWRAPPER_API': ' mkvirtualenv rmvirtualenv lsvirtualenv showvirtualenv workon add2virtualenv cdsitepackages cdvirtualenv lssitepackages toggleglobalsitepackages cpvirtualenv setvirtualenvproject mkproject cdproject mktmpenv wipeenv allvirtualenv', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/cseelab904-lx:@/tmp/.ICE-unix/32188,unix/cseelab904-lx:/tmp/.ICE-unix/32188', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c92c3ca2_85b0_47ab_aeb0_fb534e586157', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/179377084', 'DISPLAY': ':0', 'LANG': 'en_GB.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ZENOH_SESSION_CONFIG_URI': '/etc/zenoh-cpp/zenoh_session_config.json5', 'RMW_IMPLEMENTATION': 'rmw_zenoh_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/179377084/.mutter-Xwaylandauth.XTB8Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.181', 'SSH_AUTH_SOCK': '/run/user/179377084/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'KRB5CCNAME': 'FILE:/tmp/krb5cc_179377084', 'NLTK_DATA': '/usr/local/share/nltk-data', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUALENVWRAPPER_SCRIPT': '/usr/share/virtualenvwrapper/virtualenvwrapper.sh', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'QT_IM_MODULE': 'ibus', 'PWD': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg', 'LC_ALL': 'en_GB.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[1.803789] (-) TimerEvent: {}
+[1.904250] (-) TimerEvent: {}
+[2.001821] (limo_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.004363] (-) TimerEvent: {}
+[2.030851] (limo_sim) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.031578] (limo_sim) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.032811] (limo_sim) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.104492] (-) TimerEvent: {}
+[2.111358] (limo_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.204565] (-) TimerEvent: {}
+[2.289548] (main_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.289736] (main_pkg) StdoutLine: {'line': b'creating ../build/main_pkg/main_pkg.egg-info\n'}
+[2.304646] (-) TimerEvent: {}
+[2.341924] (main_pkg) StdoutLine: {'line': b'writing ../build/main_pkg/main_pkg.egg-info/PKG-INFO\n'}
+[2.355214] (main_pkg) StdoutLine: {'line': b'writing dependency_links to ../build/main_pkg/main_pkg.egg-info/dependency_links.txt\n'}
+[2.373773] (main_pkg) StdoutLine: {'line': b'writing entry points to ../build/main_pkg/main_pkg.egg-info/entry_points.txt\n'}
+[2.385789] (main_pkg) StdoutLine: {'line': b'writing requirements to ../build/main_pkg/main_pkg.egg-info/requires.txt\n'}
+[2.389548] (main_pkg) StdoutLine: {'line': b'writing top-level names to ../build/main_pkg/main_pkg.egg-info/top_level.txt\n'}
+[2.404771] (-) TimerEvent: {}
+[2.505281] (-) TimerEvent: {}
+[2.605751] (-) TimerEvent: {}
+[2.679637] (main_pkg) StdoutLine: {'line': b"writing manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'\n"}
+[2.705881] (-) TimerEvent: {}
+[2.806393] (-) TimerEvent: {}
+[2.827440] (main_pkg) StdoutLine: {'line': b"reading manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'\n"}
+[2.846942] (main_pkg) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[2.848310] (main_pkg) StdoutLine: {'line': b"writing manifest file '../build/main_pkg/main_pkg.egg-info/SOURCES.txt'\n"}
+[2.855006] (main_pkg) StdoutLine: {'line': b'running build\n'}
+[2.855668] (main_pkg) StdoutLine: {'line': b'running build_py\n'}
+[2.856933] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build\n'}
+[2.862107] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib\n'}
+[2.868050] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.876943] (main_pkg) StdoutLine: {'line': b'copying main_pkg/main_node.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.906511] (-) TimerEvent: {}
+[2.912534] (main_pkg) StdoutLine: {'line': b'copying main_pkg/__init__.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.921603] (main_pkg) StdoutLine: {'line': b'copying main_pkg/args.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.933428] (main_pkg) StdoutLine: {'line': b'copying main_pkg/marker_node.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.945799] (main_pkg) StdoutLine: {'line': b'copying main_pkg/fuzzy_avoidance.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.954126] (main_pkg) StdoutLine: {'line': b'copying main_pkg/fuzzy_right_edge.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg\n'}
+[2.960646] (main_pkg) StdoutLine: {'line': b'running install\n'}
+[2.979084] (main_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[3.006725] (-) TimerEvent: {}
+[3.074771] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.082111] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/main_node.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.091978] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/__init__.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.103543] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/args.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.106846] (-) TimerEvent: {}
+[3.137952] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/marker_node.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.157690] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/fuzzy_avoidance.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.181227] (main_pkg) StdoutLine: {'line': b'copying /mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/build/lib/main_pkg/fuzzy_right_edge.py -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg\n'}
+[3.206981] (-) TimerEvent: {}
+[3.209795] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/main_node.py to main_node.cpython-312.pyc\n'}
+[3.263213] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[3.282431] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/args.py to args.cpython-312.pyc\n'}
+[3.307101] (-) TimerEvent: {}
+[3.312253] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/marker_node.py to marker_node.cpython-312.pyc\n'}
+[3.333580] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/fuzzy_avoidance.py to fuzzy_avoidance.cpython-312.pyc\n'}
+[3.349908] (main_pkg) StdoutLine: {'line': b'byte-compiling /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg/fuzzy_right_edge.py to fuzzy_right_edge.cpython-312.pyc\n'}
+[3.385468] (main_pkg) StdoutLine: {'line': b'running install_data\n'}
+[3.389639] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/share/ament_index\n'}
+[3.396838] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/share/ament_index/resource_index\n'}
+[3.406303] (main_pkg) StdoutLine: {'line': b'creating /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/share/ament_index/resource_index/packages\n'}
+[3.407176] (-) TimerEvent: {}
+[3.442183] (main_pkg) StdoutLine: {'line': b'copying resource/main_pkg -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/share/ament_index/resource_index/packages\n'}
+[3.457830] (main_pkg) StdoutLine: {'line': b'copying package.xml -> /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/share/main_pkg\n'}
+[3.473209] (main_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.507318] (-) TimerEvent: {}
+[3.511129] (limo_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.539610] (limo_sim) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.540408] (limo_sim) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.542299] (limo_sim) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.573347] (main_pkg) StdoutLine: {'line': b'Copying ../build/main_pkg/main_pkg.egg-info to /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/python3.12/site-packages/main_pkg-0.0.0-py3.12.egg-info\n'}
+[3.593613] (limo_sim) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.607477] (-) TimerEvent: {}
+[3.687938] (main_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[3.707622] (-) TimerEvent: {}
+[3.808158] (-) TimerEvent: {}
+[3.908739] (-) TimerEvent: {}
+[3.919353] (main_pkg) StdoutLine: {'line': b'Installing main_node script to /mdrive/fa26737/LAB5_ROB/CE801/src/install/main_pkg/lib/main_pkg\n'}
+[3.931915] (main_pkg) StdoutLine: {'line': b"writing list of installed files to '/mdrive/fa26737/LAB5_ROB/CE801/src/build/main_pkg/install.log'\n"}
+[4.002857] (main_pkg) CommandEnded: {'returncode': 0}
+[4.008872] (-) TimerEvent: {}
+[4.067238] (limo_sim) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.109179] (-) TimerEvent: {}
+[4.175065] (main_pkg) JobEnded: {'identifier': 'main_pkg', 'rc': 0}
+[4.209322] (-) TimerEvent: {}
+[4.309873] (-) TimerEvent: {}
+[4.410443] (-) TimerEvent: {}
+[4.511002] (-) TimerEvent: {}
+[4.582944] (limo_sim) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[4.611269] (-) TimerEvent: {}
+[4.711825] (-) TimerEvent: {}
+[4.776180] (limo_sim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[4.811977] (-) TimerEvent: {}
+[4.841197] (limo_sim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[4.912225] (-) TimerEvent: {}
+[4.914878] (limo_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.995543] (limo_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.012352] (-) TimerEvent: {}
+[5.112818] (-) TimerEvent: {}
+[5.173239] (limo_sim) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[5.201309] (limo_sim) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.212953] (-) TimerEvent: {}
+[5.313494] (-) TimerEvent: {}
+[5.414058] (-) TimerEvent: {}
+[5.514489] (-) TimerEvent: {}
+[5.615130] (-) TimerEvent: {}
+[5.715609] (-) TimerEvent: {}
+[5.816078] (-) TimerEvent: {}
+[5.916560] (-) TimerEvent: {}
+[6.017010] (-) TimerEvent: {}
+[6.068584] (limo_sim) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[6.069301] (limo_sim) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/mdrive/fa26737/LAB5_ROB/CE801/src/limo_sim/include>\n'}
+[6.069674] (limo_sim) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[6.117189] (-) TimerEvent: {}
+[6.129079] (limo_sim) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[6.129477] (limo_sim) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[6.217328] (-) TimerEvent: {}
+[6.249765] (limo_sim) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.312182] (limo_sim) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[6.317461] (-) TimerEvent: {}
+[6.417984] (-) TimerEvent: {}
+[6.518573] (-) TimerEvent: {}
+[6.619250] (-) TimerEvent: {}
+[6.719797] (-) TimerEvent: {}
+[6.728804] (limo_sim) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[6.729244] (limo_sim) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[6.791788] (limo_sim) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.819905] (-) TimerEvent: {}
+[6.884508] (limo_sim) StdoutLine: {'line': b'-- Configuring done (6.6s)\n'}
+[6.920047] (-) TimerEvent: {}
+[7.020520] (-) TimerEvent: {}
+[7.121004] (-) TimerEvent: {}
+[7.221461] (-) TimerEvent: {}
+[7.322037] (-) TimerEvent: {}
+[7.422573] (-) TimerEvent: {}
+[7.441983] (limo_sim) StdoutLine: {'line': b'-- Generating done (0.5s)\n'}
+[7.522714] (-) TimerEvent: {}
+[7.623204] (-) TimerEvent: {}
+[7.652254] (limo_sim) StdoutLine: {'line': b'-- Build files have been written to: /mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim\n'}
+[7.669123] (limo_sim) CommandEnded: {'returncode': 0}
+[7.673447] (limo_sim) JobProgress: {'identifier': 'limo_sim', 'progress': 'build'}
+[7.673571] (limo_sim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', '--', '-j20', '-l20'], 'cwd': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'fa26737', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/ufs/serve02/users/fa26737', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '32188', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'fa26737', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-179377084.slice/user@179377084.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'fa26737', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_VIRTUALENVWRAPPER_API': ' mkvirtualenv rmvirtualenv lsvirtualenv showvirtualenv workon add2virtualenv cdsitepackages cdvirtualenv lssitepackages toggleglobalsitepackages cpvirtualenv setvirtualenvproject mkproject cdproject mktmpenv wipeenv allvirtualenv', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/cseelab904-lx:@/tmp/.ICE-unix/32188,unix/cseelab904-lx:/tmp/.ICE-unix/32188', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c92c3ca2_85b0_47ab_aeb0_fb534e586157', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/179377084', 'DISPLAY': ':0', 'LANG': 'en_GB.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ZENOH_SESSION_CONFIG_URI': '/etc/zenoh-cpp/zenoh_session_config.json5', 'RMW_IMPLEMENTATION': 'rmw_zenoh_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/179377084/.mutter-Xwaylandauth.XTB8Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.181', 'SSH_AUTH_SOCK': '/run/user/179377084/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'KRB5CCNAME': 'FILE:/tmp/krb5cc_179377084', 'NLTK_DATA': '/usr/local/share/nltk-data', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUALENVWRAPPER_SCRIPT': '/usr/share/virtualenvwrapper/virtualenvwrapper.sh', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'QT_IM_MODULE': 'ibus', 'PWD': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'LC_ALL': 'en_GB.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[7.723406] (-) TimerEvent: {}
+[7.808115] (limo_sim) StderrLine: {'line': b"gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 0.05 s in the future\n"}
+[7.823605] (-) TimerEvent: {}
+[7.894588] (limo_sim) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/node.dir/src/node.cpp.o\x1b[0m\n'}
+[7.923761] (-) TimerEvent: {}
+[8.024217] (-) TimerEvent: {}
+[8.024697] (limo_sim) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable node\x1b[0m\n'}
+[8.124349] (-) TimerEvent: {}
+[8.187713] (limo_sim) StdoutLine: {'line': b'[100%] Built target node\n'}
+[8.190276] (limo_sim) StderrLine: {'line': b'gmake[1]: warning: Clock skew detected. Your build may be incomplete.\n'}
+[8.224479] (-) TimerEvent: {}
+[8.274401] (limo_sim) CommandEnded: {'returncode': 0}
+[8.282776] (limo_sim) JobProgress: {'identifier': 'limo_sim', 'progress': 'install'}
+[8.316854] (limo_sim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim'], 'cwd': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'fa26737', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/ufs/serve02/users/fa26737', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '32188', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'fa26737', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-179377084.slice/user@179377084.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'fa26737', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_VIRTUALENVWRAPPER_API': ' mkvirtualenv rmvirtualenv lsvirtualenv showvirtualenv workon add2virtualenv cdsitepackages cdvirtualenv lssitepackages toggleglobalsitepackages cpvirtualenv setvirtualenvproject mkproject cdproject mktmpenv wipeenv allvirtualenv', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/cseelab904-lx:@/tmp/.ICE-unix/32188,unix/cseelab904-lx:/tmp/.ICE-unix/32188', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c92c3ca2_85b0_47ab_aeb0_fb534e586157', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/179377084', 'DISPLAY': ':0', 'LANG': 'en_GB.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'ZENOH_SESSION_CONFIG_URI': '/etc/zenoh-cpp/zenoh_session_config.json5', 'RMW_IMPLEMENTATION': 'rmw_zenoh_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/179377084/.mutter-Xwaylandauth.XTB8Y3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.181', 'SSH_AUTH_SOCK': '/run/user/179377084/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'KRB5CCNAME': 'FILE:/tmp/krb5cc_179377084', 'NLTK_DATA': '/usr/local/share/nltk-data', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUALENVWRAPPER_SCRIPT': '/usr/share/virtualenvwrapper/virtualenvwrapper.sh', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'LOCALHOST', 'QT_IM_MODULE': 'ibus', 'PWD': '/mdrive/fa26737/LAB5_ROB/CE801/src/build/limo_sim', 'LC_ALL': 'en_GB.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/179377084/bus,guid=3278d0336715a383ad18d7506b0ecaef', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[8.324652] (-) TimerEvent: {}
+[8.352032] (limo_sim) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.376606] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/lib/limo_sim/node\n'}
+[8.403191] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch\n'}
+[8.424227] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/old\n'}
+[8.424731] (-) TimerEvent: {}
+[8.437215] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/old/right_wall_world.launch - Copy.py\n'}
+[8.462783] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/old/limo_world.launch - Copy.py\n'}
+[8.487836] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/old/empty_world.launch - Copy.py\n'}
+[8.512682] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/old/obstacle_avoidance_world_old.launch.py\n'}
+[8.524866] (-) TimerEvent: {}
+[8.542064] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/obstacle_avoidance_world.launch.py\n'}
+[8.569699] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/empty_world.launch.py\n'}
+[8.596639] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/limo_world.launch.py\n'}
+[8.625007] (-) TimerEvent: {}
+[8.626378] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/launch/right_wall_world.launch.py\n'}
+[8.651873] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/meshes\n'}
+[8.663114] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/meshes/limo_base.dae\n'}
+[8.725277] (-) TimerEvent: {}
+[8.825818] (-) TimerEvent: {}
+[8.926319] (-) TimerEvent: {}
+[9.026810] (-) TimerEvent: {}
+[9.073679] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/meshes/limo_wheel.dae\n'}
+[9.126931] (-) TimerEvent: {}
+[9.227596] (-) TimerEvent: {}
+[9.328084] (-) TimerEvent: {}
+[9.428563] (-) TimerEvent: {}
+[9.484525] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/rviz\n'}
+[9.496648] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/rviz/model_display.rviz\n'}
+[9.520931] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/rviz/urdf.rviz\n'}
+[9.528757] (-) TimerEvent: {}
+[9.550039] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/urdf\n'}
+[9.561098] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/urdf/limo_four_diff.gazebo\n'}
+[9.586842] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/urdf/limo_four_diff.xacro\n'}
+[9.610891] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/urdf/limo_four_diff (Copy).sdf\n'}
+[9.629008] (-) TimerEvent: {}
+[9.634536] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/urdf/limo_four_diff.sdf\n'}
+[9.659680] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/worlds\n'}
+[9.669596] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/worlds/obstacle_avoidance_world.world\n'}
+[9.696828] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/worlds/right_wall_world.world\n'}
+[9.721593] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/worlds/empty_world.world\n'}
+[9.729088] (-) TimerEvent: {}
+[9.743173] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/worlds/limo_world.world\n'}
+[9.766386] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models\n'}
+[9.780774] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane\n'}
+[9.794257] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane/model-1_2.sdf\n'}
+[9.820131] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane/model-1_3.sdf\n'}
+[9.829246] (-) TimerEvent: {}
+[9.842960] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane/model-1_4.sdf\n'}
+[9.865550] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane/model.config\n'}
+[9.887273] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/ground_plane/model.sdf\n'}
+[9.908788] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun\n'}
+[9.919636] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun/model-1_3.sdf\n'}
+[9.929353] (-) TimerEvent: {}
+[9.941419] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun/model-1_2.sdf\n'}
+[9.964143] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun/model-1_4.sdf\n'}
+[9.984980] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun/model.config\n'}
+[10.029499] (-) TimerEvent: {}
+[10.031218] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/sun/model.sdf\n'}
+[10.078254] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common\n'}
+[10.090247] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes\n'}
+[10.102756] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/burger_base.dae\n'}
+[10.127881] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/lds.dae\n'}
+[10.129579] (-) TimerEvent: {}
+[10.156832] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/waffle_base.dae\n'}
+[10.183603] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/r200.dae\n'}
+[10.222330] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/tire.dae\n'}
+[10.229816] (-) TimerEvent: {}
+[10.247608] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/meshes/waffle_pi_base.dae\n'}
+[10.275658] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_common/model.config\n'}
+[10.304361] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world\n'}
+[10.316489] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes\n'}
+[10.329065] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes/hexagon.dae\n'}
+[10.329893] (-) TimerEvent: {}
+[10.358676] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/meshes/wall.dae\n'}
+[10.383466] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/model.config\n'}
+[10.413728] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/model-1_4.sdf\n'}
+[10.430040] (-) TimerEvent: {}
+[10.442455] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/models/turtlebot3_world/model.sdf\n'}
+[10.476994] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/params\n'}
+[10.493544] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/params/limo_coding_bridge.yaml\n'}
+[10.521664] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/params/gazebo2.config\n'}
+[10.530277] (-) TimerEvent: {}
+[10.592287] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/ament_index/resource_index/package_run_dependencies/limo_sim\n'}
+[10.625516] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/ament_index/resource_index/parent_prefix_path/limo_sim\n'}
+[10.630390] (-) TimerEvent: {}
+[10.657351] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/environment/ament_prefix_path.sh\n'}
+[10.681647] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/environment/ament_prefix_path.dsv\n'}
+[10.704337] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/environment/path.sh\n'}
+[10.724142] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/environment/path.dsv\n'}
+[10.730508] (-) TimerEvent: {}
+[10.750315] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/local_setup.bash\n'}
+[10.774551] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/local_setup.sh\n'}
+[10.798576] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/local_setup.zsh\n'}
+[10.820653] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/local_setup.dsv\n'}
+[10.830735] (-) TimerEvent: {}
+[10.843756] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/package.dsv\n'}
+[10.879307] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/ament_index/resource_index/packages/limo_sim\n'}
+[10.903442] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/cmake/limo_simConfig.cmake\n'}
+[10.925776] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/cmake/limo_simConfig-version.cmake\n'}
+[10.930900] (-) TimerEvent: {}
+[10.947719] (limo_sim) StdoutLine: {'line': b'-- Installing: /mdrive/fa26737/LAB5_ROB/CE801/src/install/limo_sim/share/limo_sim/package.xml\n'}
+[10.974649] (limo_sim) CommandEnded: {'returncode': 0}
+[11.031049] (-) TimerEvent: {}
+[11.131525] (-) TimerEvent: {}
+[11.232036] (-) TimerEvent: {}
+[11.332548] (-) TimerEvent: {}
+[11.386502] (limo_sim) JobEnded: {'identifier': 'limo_sim', 'rc': 0}
+[11.397776] (-) EventReactorShutdown: {}
